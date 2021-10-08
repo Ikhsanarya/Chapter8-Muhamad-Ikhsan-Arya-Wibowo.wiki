@@ -11,9 +11,11 @@
 ## 2.1	Target System Requirements
 ### Platform/OS: Android OS
 ## 2.2 Tools Used
-### Users	Tool	Use
-Ikhsan	Unity	2018.3.6f1
-Ikhsan	Andrioid SDK	31.0.0
+### | Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 | Users  | Tool | Use |
 | ------------- | ------------- |
 | Ikhsan  | Unity  | 2018.3.6f1 |
