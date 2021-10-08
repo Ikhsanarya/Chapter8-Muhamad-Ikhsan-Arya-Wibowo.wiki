@@ -10,10 +10,15 @@
 # 2. Technical Overview
 ## 2.1	Target System Requirements
 ### Platform/OS: Android OS
-## Tools Used
+## 2.2 Tools Used
 ### Users	Tool	Use
 Ikhsan	Unity	2018.3.6f1
 Ikhsan	Andrioid SDK	31.0.0
-### 
+| Users  | Tool | Use |
+| ------------- | ------------- |
+| Ikhsan  | Unity  | 2018.3.6f1 |
+| Ikhsan  | Andrioid SDK  | 31.0.0 |
+| Ikhsan  | Firebase Storage SDK  | 8.3.0 |
+
 
 
