@@ -1,8 +1,9 @@
 # Content Version History
 | Time | Ver | Author | Changes |
 | --- | --- | --- | --- |
-| Ikhsan | Unity | 2018.3.3f1 |
-| Ikhsan | Android SDK | 31.0.0 |
+| 13 September 2021 | v1.0 | Muhamad Ikhsan Arya Wibowo | Upload Full Game |
+| 6 Oktober 2021 | v1.0 | Muhamad Ikhsan Arya Wibowo | Initial Technical Design Document |
+| 31 Oktober 2021 | v1.0 | Muhamad Ikhsan Arya Wibowo | Initial Revision Technical Design Document |
 # Introduction
 ### Incremental Game atau yang biasa disebut dengan Clicker Game atau Tap Game merupakan sebuah game yang mempunyai gameplay ringkas sederhana yang dapat dimainkan hanya dengan satu jari. Player berusaha memperbanyak point dengan cara upgrade dan melakukan grinding.
 ## Purpose & Objective
@@ -42,10 +43,11 @@
 ### Menambahkan nilai pada tiap tap setelah mengupgrade sistem collection
 ## Achievment
 ### Mendapatkan reward tiap kali upgrade 
-# 4 Technical Design
-## 4.1 Class Diagram
+# Technical Design
+## Class Diagram
 ![](https://github.com/Ikhsanarya/Chapter8-Muhamad-Ikhsan-Arya-Wibowo/blob/main/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d316d784a4677775035305a64657841616b6b696872645f6f75705f653332576f68.png)
 ## Activity Diagram
+![](
 # Administrative Data
 ## Database
 | Item| Value | Note |
@@ -59,6 +61,8 @@
 | --- | --- | --- |
 | Package Name | com.dilo.incrementalgame | |
 # Reusable Codes
+## Object Spawn Method
+### Dalam game development, object spawning mengacu pada istilah pembuatan suatu objek baru ketika game sedang berlangsung. Di Unity sendiri object spawning bisa dilakukan dengan cara memanggil method Instantiate() menggunakan template dari suatu objek yang bisa berupa game object maupun prefab.
 # Other Notes
 
 
